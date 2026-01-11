@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-I'm currently working on online test series/exam platform<br>I'm looking to collaborate on full stack development projects<br>I'm currently learning about the generative ai, Java. Spring boot etc
+🔭 I'm currently working on an online test series/exam platform<br>I'm looking to collaborate on full-stack development projects<br>I'm currently learning about generative AI, JAVA, Spring boot etc
 
 
 ## 🌐 Socials:
