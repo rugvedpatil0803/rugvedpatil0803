@@ -71,17 +71,7 @@ Enterprise budgeting platform built using Angular, Django, and PostgreSQL.
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rugvedpatil0803&show_icons=true&theme=transparent"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rugvedpatil0803&layout=compact&theme=transparent"/>
-</p>
-
----
-
 ## Connect With Me
 
 - LinkedIn: https://linkedin.com/in/rugved-ajit-patil
-- GitHub: https://github.com/rugvedpatil0803
 - Email: rugved.patil0803@gmail.com
